@@ -8,6 +8,10 @@
 ;; Prevent autonomous agents from planting host-executed git hooks in the active workdir
 (deny file-write* (workdir-subpath "/.git/hooks"))
 
+;; Allow OpenCode v2's ancestor stat() check on ~/.git (dotfiles repo).
+;; Grants stat() existence/type metadata ONLY — directory listing and file contents stay blocked.
+(allow file-read-metadata (home-literal "/.git"))
+
 ;; Allow reading/writing shared OpenCode implementation plans across all projects
 (allow file-read-metadata (home-literal "/.opencode"))
 (allow file-read* file-write* (home-subpath "/.opencode/plans"))
