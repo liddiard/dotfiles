@@ -1,0 +1,13 @@
+;; LLM-generated from: https://aistudio.google.com/prompts/19ijMvBBuawn151643o7osAcoz7KTK4IK
+;; Machine-wide Safehouse exceptions (loaded last).
+;; Safehouse blocks the sandboxed agent from editing this file by default.
+
+;; Example: allow reading your global gitignore if you use one
+;; (allow file-read* (home-literal "/.gitignore_global"))
+
+;; Prevent autonomous agents from planting host-executed git hooks in the active workdir
+(deny file-write* (workdir-subpath "/.git/hooks"))
+
+;; Allow reading/writing shared OpenCode implementation plans across all projects
+(allow file-read-metadata (home-literal "/.opencode"))
+(allow file-read* file-write* (home-subpath "/.opencode/plans"))

@@ -1,6 +1,7 @@
 tap "anomalyco/tap"
 tap "arthur-ficial/tap", "https://github.com/Arthur-Ficial/homebrew-tap"
 tap "d12frosted/emacs-plus"
+tap "eugene1g/safehouse"
 tap "mczachurski/wallpapper"
 # Library for manipulating PNG images
 brew "libpng"
@@ -60,6 +61,8 @@ brew "yt-dlp"
 brew "anomalyco/tap/opencode-v2", trusted: true
 # On-device Apple FoundationModels CLI and OpenAI-compatible server
 brew "arthur-ficial/tap/apfel", trusted: true
+# macOS sandbox wrapper for coding agents
+brew "eugene1g/safehouse/agent-safehouse", trusted: true
 brew "mczachurski/wallpapper/wallpapper", trusted: true
 # Real-time strategy game
 cask "0-ad"

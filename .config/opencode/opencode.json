@@ -1,12 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
 
-  // Prompt the user for permission before executing any bash/shell commands.
-  // Other tools (read, edit, etc.) are left at their defaults.
-  "permission": {
-    "bash": "ask"
-  },
-
   "mcp": {
     "chrome-devtools": {
       "type": "local",
@@ -17,6 +11,9 @@
     "@mohak34/opencode-notifier@latest",
     "@upstash/context7-opencode"
   ],
+  "websearch": {
+    "provider": "firecrawl"
+  },
 
   // Snapshots were eating up over 100 GB of disk space
   "snapshots": false
