@@ -31,10 +31,18 @@ If a command fails with a quota error, inform the user and suggest `npx ctx7@lat
 - When writing commit messages, use the Convential Commits syntax style.
 - If the change is non-trivial, describe it in additional detail with a commit message body.
 
-## JavaScript & TypeScript coding guidelines
+## General coding guidelines
+
+Applies to all languages:
 
 - Follow the DRY (don't repeat yourself) principle: Abstract shared logic into reusable functions.
 - Always look for opportunities to simplify existing code when making changes that affect it.
+- Write descriptive but brief code comments:
+  - Whenever the code is doing something that may be unintuitive for a human or agent reading it later.
+  - Write code comments when several lines within a function are doing a specific thing together: a thematic grouping that doesn't warrant its own function.
+
+## JavaScript & TypeScript coding guidelines
+
 - Use modern ECMAScript syntax.
 - Coding style is single-quote strings, and no semicolons (except where required).
 - Prefer arrow function declaration syntax, and use implicit return for single-expression functions.
