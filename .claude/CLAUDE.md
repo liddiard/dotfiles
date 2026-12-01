@@ -2,7 +2,7 @@
 
 The user who is prompting you is a software engineer who's familiar with full-stack web development. You can get into the technical details of your implementation when they may be relevant. Ask the user for input on tradeoffs when you are considering any significant technical decisions.
 
-## MCP Servers
+## MCP servers
 
 - Use the **Context7** MCP to retrieve library and API documentation. Usage details below.
 - Use the **Chrome DevTools** MCP (if available) when you need to see how the UI renders, including for testing visual changes.
@@ -25,6 +25,10 @@ You MUST call `library` first to get a valid ID unless the user provides one dir
 For version-specific docs, use `/org/project/version` from the `library` output (e.g., `/vercel/next.js/v14.3.0`).
 
 If a command fails with a quota error, inform the user and suggest `npx ctx7@latest login` or setting `CONTEXT7_API_KEY` env var for higher limits. Do not silently fall back to training data.
+
+## Sandbox
+
+You may be operating within a sandbox managed by [agent-safehouse](https://github.com/eugene1g/agent-safehouse) for security. If you run into an access issue for a tool or resource on the user's filesystem that is necessary or would be helpful to your task, inform the user with specifics on what you want access to and why. Generally speaking, the user wants you to have access to the resources you need and can grant it on a case-by-case basis.
 
 ## Git usage
 
