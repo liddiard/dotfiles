@@ -126,6 +126,8 @@ cask "obs"
 cask "obsidian"
 # Collaboration platform for API development
 cask "postman"
+# VPN client
+cask "private-internet-access"
 # Geographic Information System
 cask "qgis"
 # Instant messaging application focusing on security
