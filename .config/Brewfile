@@ -66,6 +66,8 @@ brew "eugene1g/safehouse/agent-safehouse", trusted: true
 brew "mczachurski/wallpapper/wallpapper", trusted: true
 # Real-time strategy game
 cask "0-ad"
+# Watch local content on Apple TV and Chromecast
+cask "airflow"
 # Memory training application
 cask "anki"
 # Temporary notes with calculations and extensible features
@@ -110,6 +112,8 @@ cask "handbrake-app"
 cask "hot"
 # Free and open-source media player
 cask "iina"
+# Tool to optimise images to a smaller size
+cask "imageoptim"
 # Terminal emulator as alternative to Apple's Terminal app
 cask "iterm2"
 # Enable generative AI features in iTerm2
