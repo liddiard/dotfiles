@@ -39,10 +39,10 @@ brew "imagemagick"
 brew "jpeg"
 # Library to render SVG files using Cairo
 brew "librsvg"
-# LLM inference in C/C++
-brew "llama.cpp"
 # Port scanning utility for large networks
 brew "nmap"
+# Create, run, and share large language models (LLMs)
+brew "ollama"
 # Pinentry for GPG on Mac
 brew "pinentry-mac"
 # Execute binaries from Python packages in isolated environments
