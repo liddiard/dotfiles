@@ -1,10 +1,14 @@
 {
   "$schema": "https://opencode.ai/config.json",
-
   "mcp": {
     "chrome-devtools": {
       "type": "local",
-      "command": ["npx", "chrome-devtools-mcp@latest"]
+      "command": [
+        "npx",
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--isolated"
+      ]
     }
   },
   "plugin": [
@@ -14,7 +18,6 @@
   "websearch": {
     "provider": "firecrawl"
   },
-
   // Snapshots were eating up over 100 GB of disk space
   "snapshots": false
 }
