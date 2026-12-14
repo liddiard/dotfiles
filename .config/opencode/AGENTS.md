@@ -39,12 +39,12 @@ You may be operating within a sandbox managed by [agent-safehouse](https://githu
 
 ## General coding guidelines
 
-Applies to all languages:
-
 - Follow the DRY (don't repeat yourself) principle: Abstract shared logic into reusable functions.
 - Store values in descriptive identifiers. Use constants unless a variable is required.
 - Always look for opportunities to simplify and improve existing code when making changes that touch it. If the changes would be minor, you can make it as part of an unrelated task. If the changes would be major, flag them to the user as a potential improvement you could work on.
 - Write descriptive but brief code comments:
   - whenever the code is doing something that may be unintuitive for a human or agent reading it later
   - when several lines within a function are doing a specific thing together: a thematic grouping that doesn't warrant its own function
+- If the language supports them, always write/update a docstring for a function you are creating/updating. For JavaScript/TypeScript code, use the JSDoc syntax. For Python, follow PEP 257 guidelines.
 - Prefer functional programming patterns over imperative.
+- Update relevant documentation files (e.g., README.md, AGENTS.md) when you make code changes that would render the existing documentation outdated, or when you make a significant change that should be added to documentation.
